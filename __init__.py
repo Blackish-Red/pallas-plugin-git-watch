@@ -26,7 +26,7 @@ __plugin_meta__ = PluginMetadata(
     extra={
         "help_tag": "tool",
         "help_audience": "superuser",
-        "version": "0.1.0",
+        "version": "0.1.5",
         "menu_template": PLUGIN_MENU_TEMPLATE,
         "command_permissions": command_perm_list(
             command_perm_row(f"{PLUGIN_ID}.check", "git 检查", "superuser"),
